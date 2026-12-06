@@ -1,0 +1,12 @@
+# Python packages for Streamlit Community Cloud (no GPU there).
+# The extra index gives the much smaller CPU-only PyTorch build.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+timm
+albumentations
+scikit-learn
+pandas
+matplotlib
+grad-cam
+streamlit
