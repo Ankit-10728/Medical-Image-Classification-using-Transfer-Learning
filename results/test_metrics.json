@@ -1,7 +1,29 @@
 {
-  "accuracy": 0.7791754018169113,
-  "balanced_accuracy": 0.6719945191185486,
-  "macro_f1": 0.648469377994011,
-  "macro_roc_auc": 0.9414839215777419,
-  "melanoma_recall": 0.5283018867924528
+  "Baseline (224px)": {
+    "accuracy": 0.7791754018169113,
+    "balanced_accuracy": 0.6719945191185486,
+    "macro_f1": 0.648469377994011,
+    "macro_roc_auc": 0.9415377142360075,
+    "mel_recall": 0.5283018867924528,
+    "mel_precision": 0.4421052631578947,
+    "mel_missed_as_nv": 43
+  },
+  "320px": {
+    "accuracy": 0.8357791754018169,
+    "balanced_accuracy": 0.6860589552310777,
+    "macro_f1": 0.6821270646668116,
+    "macro_roc_auc": 0.9579136223173722,
+    "mel_recall": 0.5534591194968553,
+    "mel_precision": 0.6111111111111112,
+    "mel_missed_as_nv": 46
+  },
+  "320px + mel threshold 0.12": {
+    "accuracy": 0.8071278825995807,
+    "balanced_accuracy": 0.6863330067722183,
+    "macro_f1": 0.6763601763244742,
+    "macro_roc_auc": 0.9579136223173722,
+    "mel_recall": 0.710691823899371,
+    "mel_precision": 0.44841269841269843,
+    "mel_missed_as_nv": 31
+  }
 }
