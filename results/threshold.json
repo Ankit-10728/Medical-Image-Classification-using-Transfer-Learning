@@ -1,0 +1,19 @@
+{
+  "model_name": "efficientnet_b0",
+  "img_size": 320,
+  "use_tta": false,
+  "mel_threshold": 0.12,
+  "target_mel_recall": 0.7,
+  "val_default": {
+    "bal_acc": 0.7972916827730653,
+    "macro_f1": 0.767422752654529,
+    "mel_recall": 0.5723270440251572,
+    "mel_precision": 0.5796178343949044
+  },
+  "val_with_threshold": {
+    "bal_acc": 0.7886509380554821,
+    "macro_f1": 0.7581098919935864,
+    "mel_recall": 0.7044025157232704,
+    "mel_precision": 0.4043321299638989
+  }
+}
