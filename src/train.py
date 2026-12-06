@@ -22,9 +22,9 @@ from model import build_model, count_trainable, freeze_backbone, unfreeze_all
 # ---------------- Settings (change these to experiment) ----------------
 CONFIG = {
     "model_name": "efficientnet_b0",
-    "img_size": 224,
-    "batch_size": 32,       # lower to 16 if you get "CUDA out of memory"
-    "num_workers": 4,       # CPU processes loading images in parallel
+    "img_size": 320,
+    "batch_size": 16,       # lower to 16 if you get "CUDA out of memory"
+    "num_workers": 2,       # CPU processes loading images in parallel
     "stage1_epochs": 3,     # head only
     "stage1_lr": 1e-3,
     "stage2_epochs": 15,    # full fine-tuning
@@ -32,7 +32,7 @@ CONFIG = {
     "weight_decay": 1e-4,
     "seed": 42,
 }
-CKPT_DIR = Path("checkpoints")
+CKPT_DIR = Path("checkpoints") / f"{CONFIG['model_name']}_{CONFIG['img_size']}"
 BEST_PATH = CKPT_DIR / "best_model.pth"
 LOG_PATH = CKPT_DIR / "training_log.csv"
 
